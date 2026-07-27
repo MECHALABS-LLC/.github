@@ -6,5 +6,5 @@
 ## <a href = "https://github.com/MECHALABS-LLC/TERM1B1TB0T">TERM1B1TB0T</a>
 <img src = "https://github.com/user-attachments/assets/b4777305-b2b7-4417-a122-8dc51ef75118" alt = "TERM1B1TB0T_bootanimate" width = "500" />
 
-## <a href = "https://github.com/MECHALABS-LLC/AGC_Sim_Visual_Emulator>AGC_Sim_Visual_Emulator</a>
+## <a href = "https://github.com/MECHALABS-LLC/AGC_Sim_Visual_Emulator">AGC_Sim_Visual_Emulator</a>
 <img width="800" height="404" alt="AGC_Sim_Visual_Emulator" src="https://github.com/user-attachments/assets/db344aea-4b4e-4e51-862e-08dd0a9c7d27" />
